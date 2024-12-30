@@ -8,7 +8,7 @@
 ╚══════╝╚═╝  ╚═╝     ╚═╝╚═════╝ ╚══════╝
 ```
 
-# An Introduction to Zx-Ide
+## An Introduction to Zx-Ide
 
 Extension for development on retro computers with vscode.
 
