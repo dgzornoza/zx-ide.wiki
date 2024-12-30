@@ -2,5 +2,5 @@
 
 * [Home](https://github.com/dgzornoza/zx-ide/wiki)
 * [Installation](installation)
-* [Docker Usage](Docker-Usage)
+* [Requirements](Requirements)
 * [Licence](license)
