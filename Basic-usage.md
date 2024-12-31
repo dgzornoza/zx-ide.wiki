@@ -9,4 +9,8 @@
 - All ready to develop your project
 
 
+
+https://github.com/user-attachments/assets/4548385f-6b06-479c-8ceb-f86426b9f7cf
+
+
 Refers to [Wiki](https://github.com/dgzornoza/zx-ide/wiki) for more information.
