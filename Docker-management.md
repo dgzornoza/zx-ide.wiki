@@ -18,7 +18,7 @@
 ## Basic commands
 The basic management of docker is done through commands, however depending on the installation, you may have UI such as docker-desktop. There is also the possibility of using the '[vscode-docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)' extension to manage docker. Here are the basic commands, using docker-desktop or the vscode extension they can be managed visually.
 
-## Containers
+### Containers
 
 ```bash
 
@@ -40,7 +40,7 @@ To remove containers that have not been used in a while and free up memory, you 
 docker container prune --filter "until=168h"
 ```
 
-## Images
+### Images
 
 ```bash
 # list images
@@ -48,23 +48,6 @@ docker image ls
 
 # remove image
 docker rmi <id or name>
-
-
-```
-
-## Volumes
-
-```bash
-
-# list containers ('-a' list all containers, running or stopped)
-docker ps -a
-
-# list images
-docker image ls
-
-# list volumes
-docker volume ls
-
 
 ```
 
