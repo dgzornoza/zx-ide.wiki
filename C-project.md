@@ -14,6 +14,8 @@ Environment using DeZog for debugging, currently supported C-Debug and ASM-debug
 
 ## Debugging z88dk
 
+> Remarks: currently only can debug with SDCC compiler (new/classic lib), sccz80 not allow debug.
+
 There are two different ways to debug:
 - Debug the original C/ASM source files
 - Debug the generated assembly code (using comments produced from the C/ASM source)
